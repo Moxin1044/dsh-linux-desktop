@@ -41,6 +41,7 @@
   "files": [
     "index.js",
     "portal-shot.py",
+    "pointer.py",
     "cordis.patch.yml",
     "README.md",
     "LICENSE"
